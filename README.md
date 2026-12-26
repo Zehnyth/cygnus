@@ -203,3 +203,7 @@ Branches follow `<TICKET>--<kebab-description>`. Run `golangci-lint run`
 before sending changes (config: `.golangci.yml`). See
 [`CLAUDE.md`](CLAUDE.md) for the full architectural conventions this
 codebase enforces.
+
+## License
+
+Cygnus is licensed under the [Apache License 2.0](LICENSE).
